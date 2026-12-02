@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Project</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #0f172a;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        header {
+            background-color: #111c32;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        .header-title {
+            font-size: 40px;
+            font-weight: bold;
+            margin: 0;
+            color: white;
+        }
+
+        .header-subtitle {
+            color: #94a3b8;
+            margin-top: 8px;
+        }
+
+        .program-card {
+            background-color: #111c32;
+            border: 1px solid #0879ff;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            height: 280px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .program-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,121,255,0.25);
+        }
+
+        .icon-box {
+            width: 65px;
+            height: 65px;
+            background-color: #0b1930;
+            border: 1px solid #0879ff;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .icon-box i {
+            font-size: 30px;
+            color: #00d9ff;
+        }
+
+        .program-card h3 {
+            color: #60a5fa;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .program-card p {
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .btn-custom {
+            background-color: #0879ff;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            padding: 9px 18px;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .btn-custom:hover {
+            background-color: #0056b3;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="header-title">JavaScript</h1>
+            <p class="header-subtitle">
+                Click On Any Button To View Program
+            </p>
+        </div>
+    </header>
+
+    <div class="container mt-5 mb-5">
+        <div class="row g-4 justify-content-center">
+
+            <!-- 1. Addition of Two Numbers -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <h3>Addition of Two Numbers</h3>
+                    <p>This program adds two numbers and displays their sum.</p>
+                    <a href="./index1.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 2. Swap Using Third Variable -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-right-left"></i>
+                    </div>
+                    <h3>Swap Using Third Variable</h3>
+                    <p>Exchange two numbers using a temporary variable.</p>
+                    <a href="./index2.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 3. Swap Without Third Variable -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+                    <h3>Swap Without Third Variable</h3>
+                    <p>Swap two numbers without using an extra variable.</p>
+                    <a href="./index3.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 4. Area of Rectangle -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-regular fa-square"></i>
+                    </div>
+                    <h3>Area of Rectangle</h3>
+                    <p>Calculate rectangle area using length multiplied by width.</p>
+                    <a href="./index4.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 5. Area of Circle -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-regular fa-circle"></i>
+                    </div>
+                    <h3>Area of Circle</h3>
+                    <p>Calculate circle area using π × radius × radius.</p>
+                    <a href="./index5.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 6. Even or Odd -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-circle-half-stroke"></i>
+                    </div>
+                    <h3>Even or Odd Number</h3>
+                    <p>Check whether a given number is even or odd.</p>
+                    <a href="./index6.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 7. Largest of Two Numbers -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-arrow-up-wide-short"></i>
+                    </div>
+                    <h3>Largest of Two Numbers</h3>
+                    <p>Compare two numbers and display the largest number.</p>
+                    <a href="./index7.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 8. Largest of Three Numbers -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-chart-simple"></i>
+                    </div>
+                    <h3>Largest of Three Numbers</h3>
+                    <p>Find the largest number among three numbers.</p>
+                    <a href="./index8.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 9. Positive Negative Zero -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                    <h3>Positive, Negative or Zero</h3>
+                    <p>Check whether a number is positive, negative or zero.</p>
+                    <a href="./index9.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 10. Student Grade Calculator -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3>Student Grade Calculator</h3>
+                    <p>Calculate student grade according to obtained marks.</p>
+                    <a href="./index10.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 11. Simple Interest -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                    </div>
+                    <h3>Simple Interest Calculator</h3>
+                    <p>Calculate interest using principal, rate and time.</p>
+                    <a href="./index11.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 12. Electricity Bill -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3>Electricity Bill Calculator</h3>
+                    <p>Calculate electricity bill according to units consumed.</p>
+                    <a href="./index12.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 13. Employee Gross Salary -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3>Employee Gross Salary</h3>
+                    <p>Calculate gross salary using basic salary, HRA and DA.</p>
+                    <a href="./index13.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 14. Discount Calculator -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-tags"></i>
+                    </div>
+                    <h3>Discount Calculator</h3>
+                    <p>Calculate discount amount and final product price.</p>
+                    <a href="./index14.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 15. Percentage Calculator -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-percent"></i>
+                    </div>
+                    <h3>Percentage Calculator</h3>
+                    <p>Calculate percentage using total and obtained marks.</p>
+                    <a href="./index15.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 16. Print Numbers 1 to 10 -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-list-ol"></i>
+                    </div>
+                    <h3>Print Numbers 1 to 10</h3>
+                    <p>Display numbers from 1 to 10 using a loop.</p>
+                    <a href="./index16.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 17. Sum of First 10 Numbers -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-calculator"></i>
+                    </div>
+                    <h3>Sum of First 10 Numbers</h3>
+                    <p>Calculate the sum of first 10 natural numbers using a loop.</p>
+                    <a href="./index17.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 18. Multiplication Table -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-table"></i>
+                    </div>
+                    <h3>Multiplication Table</h3>
+                    <p>Print the multiplication table of a given number.</p>
+                    <a href="./index18.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 19. Factorial -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-square-root-variable"></i>
+                    </div>
+                    <h3>Factorial of a Number</h3>
+                    <p>Calculate factorial by multiplying positive integers.</p>
+                    <a href="./index19.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+            <!-- 20. Reverse Number -->
+            <div class="col-lg-6 col-md-6">
+                <div class="program-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-rotate-left"></i>
+                    </div>
+                    <h3>Reverse a Number</h3>
+                    <p>Reverse the digits of a given number.</p>
+                    <a href="index20.html" class="btn-custom">View Program</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
