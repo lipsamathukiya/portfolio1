@@ -14,44 +14,152 @@
         crossorigin="anonymous"></script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
-        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
 
-    <title>Portfolio</title>
+    <title>Lipsa Mathukiya | Portfolio</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 75px;
+        }
+
+        body {
+            background: #0f172a;
+            overflow-x: hidden;
+        }
+
+        .project-card {
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(13, 202, 240, 0.4);
+        }
+
+        /* Featured Live Project */
+
+        .featured-project {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #071a3d, #082b73, #0b1740);
+            border: 1px solid #0dcaf0;
+            border-radius: 22px;
+            box-shadow: 0 0 25px rgba(13, 202, 240, 0.16);
+            transition: all 0.35s ease;
+        }
+
+        .featured-project:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0 35px rgba(13, 202, 240, 0.3);
+        }
+
+        .featured-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(13, 202, 240, 0.14);
+            border: 1px solid #0dcaf0;
+            color: #0dcaf0;
+            border-radius: 30px;
+            padding: 8px 15px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .featured-badge i {
+            font-size: 9px;
+        }
+
+        .featured-preview {
+            width: 100%;
+            height: 350px;
+            display: block;
+            border: 0;
+            background: white;
+            border-radius: 12px;
+        }
+
+        .featured-tech {
+            display: inline-block;
+            padding: 7px 13px;
+            margin: 4px 3px 4px 0;
+            border: 1px solid rgba(13, 202, 240, 0.5);
+            background: rgba(13, 202, 240, 0.1);
+            color: #b9f3ff;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .featured-live-btn {
+            background: #0dcaf0;
+            color: #071a3d;
+            border: 1px solid #0dcaf0;
+            border-radius: 25px;
+            padding: 11px 22px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .featured-live-btn:hover {
+            background: white;
+            color: #071a3d;
+            border-color: white;
+        }
+
+        .featured-github-btn {
+            color: white;
+            border: 1px solid white;
+            border-radius: 25px;
+            padding: 11px 22px;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .featured-github-btn:hover {
+            background: white;
+            color: #071a3d;
+        }
+
+        .live-project-preview {
+            width: 100%;
+            height: 200px;
+            display: block;
+            border: 0;
+            background: #ffffff;
+        }
+
+        .live-project-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 11px;
+            border-radius: 20px;
+            color: #b7f7cf;
+            background: rgba(25, 135, 84, 0.18);
+            border: 1px solid rgba(25, 135, 84, 0.7);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+        }
+
+        @media (max-width: 767px) {
+            .featured-preview {
+                height: 240px;
+            }
+
+            .featured-project {
+                border-radius: 15px;
+            }
+        }
+    </style>
 </head>
-
-<style>
-    .project-card {
-        transition: all 0.3s ease;
-    }
-
-    .project-card:hover {
-        transform: translateY(-10px);
-        box-shadow: 0 10px 25px rgba(13, 202, 240, 0.4);
-    }
-
-    .live-project-preview {
-        width: 100%;
-        height: 200px;
-        display: block;
-        border: 0;
-        background: #ffffff;
-    }
-
-    .live-project-label {
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        padding: 5px 11px;
-        border-radius: 20px;
-        color: #b7f7cf;
-        background: rgba(25, 135, 84, 0.18);
-        border: 1px solid rgba(25, 135, 84, 0.7);
-        font-size: 12px;
-        font-weight: 700;
-        letter-spacing: 0.4px;
-    }
-</style>
 
 <body>
 
@@ -435,69 +543,130 @@
                 </p>
             </div>
 
-            <div class="row g-4 justify-content-center">
+            <!-- Featured SkillSwap Hub Project -->
+            <div class="featured-project p-3 p-md-4 p-lg-5 mb-5">
 
-                <!-- SkillSwap Hub Live Project -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 project-card"
-                        style="background:#082b73;border:1px solid #0dcaf0;
-                        border-radius:12px;overflow:hidden;
-                        box-shadow:0 0 18px rgba(13,202,240,0.18);">
+                <div class="row g-4 align-items-center">
 
-                        <div style="height:200px;position:relative;background:#ffffff;">
+                    <!-- Project Details -->
+                    <div class="col-lg-5">
+
+                        <span class="featured-badge mb-3">
+                            <i class="fa-solid fa-circle"></i>
+                            FEATURED LIVE PROJECT
+                        </span>
+
+                        <h2 class="fw-bold text-white mt-3 mb-2"
+                            style="font-size:clamp(28px,4vw,42px);">
+                            SkillSwap <span class="text-info">Hub</span>
+                        </h2>
+
+                        <h5 class="text-info mb-3">
+                            Skill Learning & Exchange Platform
+                        </h5>
+
+                        <p style="color:#e2e8f0;line-height:1.9;">
+                            SkillSwap Hub is a MERN Stack web application where
+                            users can share their skills, learn new skills and
+                            connect with other learners. It provides a platform
+                            for exchanging knowledge and improving skills.
+                        </p>
+
+                        <h6 class="text-white fw-bold mt-4 mb-2">
+                            Technologies Used
+                        </h6>
+
+                        <div class="mb-3">
+                            <span class="featured-tech">
+                                <i class="fa-brands fa-react me-1"></i> React.js
+                            </span>
+
+                            <span class="featured-tech">
+                                <i class="fa-brands fa-node-js me-1"></i> Node.js
+                            </span>
+
+                            <span class="featured-tech">
+                                <i class="fa-solid fa-server me-1"></i> Express.js
+                            </span>
+
+                            <span class="featured-tech">
+                                <i class="fa-solid fa-database me-1"></i> MongoDB
+                            </span>
+                        </div>
+
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+
+                            <a href="https://skill-swap-hub-tau.vercel.app/"
+                                target="_blank" rel="noopener noreferrer"
+                                class="featured-live-btn">
+                                <i class="fa-solid fa-arrow-up-right-from-square me-2"></i>
+                                Visit Live Website
+                            </a>
+
+                            <a href="https://github.com/lipsamathukiya/SkillSwap-Hub"
+                                target="_blank" rel="noopener noreferrer"
+                                class="featured-github-btn">
+                                <i class="fa-brands fa-github me-2"></i>
+                                GitHub
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Live Website Preview -->
+                    <div class="col-lg-7">
+
+                        <div class="p-2 rounded-4"
+                            style="background:#ffffff;border:2px solid #0dcaf0;
+                            box-shadow:0 0 25px rgba(13,202,240,0.25);">
+
+                            <div class="d-flex align-items-center gap-2 px-2 py-2"
+                                style="background:#e9f5ff;border-radius:8px 8px 0 0;">
+
+                                <span style="width:10px;height:10px;background:#ff5f57;border-radius:50%;"></span>
+                                <span style="width:10px;height:10px;background:#febc2e;border-radius:50%;"></span>
+                                <span style="width:10px;height:10px;background:#28c840;border-radius:50%;"></span>
+
+                                <small class="ms-2 text-dark fw-semibold">
+                                    SkillSwap Hub - Live Preview
+                                </small>
+                            </div>
+
                             <iframe
                                 src="https://skill-swap-hub-tau.vercel.app/"
                                 title="SkillSwap Hub Live Website Preview"
-                                class="live-project-preview"
+                                class="featured-preview"
                                 loading="lazy"
                                 referrerpolicy="strict-origin-when-cross-origin"
                                 allow="fullscreen">
                             </iframe>
+
                         </div>
 
-                        <div class="card-body d-flex flex-column" style="color:white;">
-
-                            <div class="d-flex align-items-center justify-content-between gap-2 mb-2">
-                                <h4 class="fw-bold mb-0">SkillSwap Hub</h4>
-
-                                <span class="live-project-label">
-                                    <i class="fa-solid fa-circle" style="font-size:7px;"></i>
-                                    LIVE
-                                </span>
-                            </div>
-
-                            <p style="color:#e2e8f0;">
-                                A MERN Stack Skill Learning & Exchange Platform where users can share skills,
-                                learn new skills and connect with other learners.
-                            </p>
-
-                            <p class="mb-3" style="color:#9eeaf9;font-size:13px;">
-                                React JS · Node.js · Express.js · MongoDB
-                            </p>
-
-                            <div class="mt-auto d-flex flex-wrap justify-content-center gap-2">
-
-                                <a href="https://skill-swap-hub-tau.vercel.app/"
-                                    target="_blank" rel="noopener noreferrer"
-                                    class="btn"
-                                    style="background:#0dcaf0;color:#082b73;
-                                    border-radius:20px;font-weight:600;">
-                                    <i class="fa-solid fa-arrow-up-right-from-square me-1"></i>
-                                    Visit Live Website
-                                </a>
-
-                                <a href="https://github.com/lipsamathukiya/SkillSwap-Hub"
-                                    target="_blank" rel="noopener noreferrer"
-                                    class="btn btn-outline-light"
-                                    style="border-radius:20px;">
-                                    <i class="fa-brands fa-github me-1"></i>
-                                    GitHub
-                                </a>
-
-                            </div>
+                        <div class="text-center mt-3">
+                            <small style="color:#b9f3ff;">
+                                <i class="fa-solid fa-circle-check me-1"></i>
+                                Live Project
+                            </small>
                         </div>
+
                     </div>
+
                 </div>
+            </div>
+
+            <!-- Other Projects -->
+            <div class="text-center text-white mb-4">
+                <h3 class="fw-bold">
+                    <span class="text-info">Other</span> Projects
+                </h3>
+                <p style="color:#d9e2ec;">
+                    Explore my other practice projects and programming work.
+                </p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
 
                 <!-- HTML Project -->
                 <div class="col-md-6 col-lg-4">
@@ -821,6 +990,20 @@
             </div>
         </div>
     </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-4"
+        style="background:#0b0f19;border-top:1px solid #164b9c;">
+
+        <p class="mb-1 text-white">
+            © 2026 <span class="text-info fw-bold">Lipsa Mathukiya</span>. All Rights Reserved.
+        </p>
+
+        <small style="color:#cbd5e1;">
+            Designed with <i class="fa-solid fa-heart text-danger"></i> and Bootstrap
+        </small>
+
+    </footer>
 
 </div>
 
