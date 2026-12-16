@@ -1,0 +1,76 @@
+body {
+    background-color: rgb(171, 203, 231);
+}
+
+h2 {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+    
+}
+
+.slider {
+    display: flex;
+    width: 100%;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.card {
+    width: 500px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    padding: 20px;
+
+}
+
+.slider-img {
+    width: 500px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    display: none;
+
+}
+
+.title h3 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    font-size: 25px;
+    
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 15px;
+}
+
+button {
+    background-color: rgb(17, 48, 224);
+    color: white;
+    font-size: 15px;
+    border-radius: 30px;
+    border: none;
+    padding: 10px 20px;
+}
+
+button:hover {
+    background-color: rgb(7, 131, 189);
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+    }
+
+    .slider-img {
+        width: 100%;
+        height: 220px;
+    }
+}
