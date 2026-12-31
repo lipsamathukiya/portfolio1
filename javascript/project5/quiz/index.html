@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <h1>🎯 Emoji Quiz Game</h1>
+        <div class="language-buttons">
+            <button onclick="changeLanguage('en')">English</button>
+            <button onclick="changeLanguage('gu')">ગુજરાતી</button>
+        </div>
+
+
+        <div class="quiz-header">
+            <p id="questionNumber">Question 1 / 10</p>
+            <p id="timer">⏱ 15</p>
+        </div>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <h2 id="question">Guess the Emoji</h2>
+
+        <div id="emoji">🌞 + 🌻</div>
+
+        <div id="options"></div>
+
+        <p id="result"></p>
+
+        <button id="nextBtn">Next</button>
+
+    </div>
+
+
+</body>
+
+</html>

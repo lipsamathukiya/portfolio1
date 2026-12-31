@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.quiz-container {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #5546d8;
+    margin-bottom: 25px;
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#questionNumber {
+    color: #555;
+    font-weight: bold;
+}
+
+#timer {
+    color: #e53935;
+    font-weight: bold;
+    border: 2px solid #e53935;
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 8px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 10%;
+    height: 100%;
+    background: #5546d8;
+    transition: width 0.3s;
+}
+
+#question {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#emoji {
+    font-size: 65px;
+    margin-bottom: 25px;
+}
+
+#options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.option {
+    padding: 15px 8px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option:hover {
+    background: #eeeaff;
+    border-color: #5546d8;
+}
+
+.option.selected {
+    background: #5546d8;
+    color: white;
+    border-color: #5546d8;
+}
+
+.option.correct {
+    background: #d4edda;
+    border-color: green;
+    color: green;
+}
+
+.option.wrong {
+    background: #f8d7da;
+    border-color: red;
+    color: red;
+}
+
+.option:disabled {
+    cursor: not-allowed;
+}
+
+#result {
+    margin: 20px 0;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#nextBtn {
+    background: #5546d8;
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#nextBtn:hover {
+    background: #4031b5;
+}
+#button1{
+    background-color: #4031b5;
+}
+.language-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+
+.language-buttons button {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+}
+
+.language-buttons button:hover {
+    background-color:#baeebc
+}
